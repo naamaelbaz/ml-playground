@@ -1,0 +1,77 @@
+.progress-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* center icons/labels horizontally */
+    position: relative; /* allow absolute bar behind */
+    height: 520px;
+    
+}
+
+/* NEW: continuous line */
+.progress-bar-bg {
+    position: absolute; /* allow steps to sit on top */
+    top: 0;
+    left: 20px; /* center the bar relative to icons */
+    width: 10px; /* thickness of the bar */
+    height: 100%; /* span full height of wrapper */
+    background: #eee; /* light gray background */
+    border-radius: 2px; /* rounded ends */
+    z-index: 1; /* behind icons */
+}
+
+.progress-bar-fill {
+    position: absolute; 
+    top:0;
+    left: 0;
+    width: 100%; /* same as bar width */
+    background-color: #63a6dd; /* filled color */
+    border-radius: 2px;
+    transition: height 0.3s ease; /* smooth height animation */
+}
+
+/* step container */
+.progress-step {
+    z-index: 2; /* above bar */
+    display: flex;
+    flex-direction: column; /* icon + label side by side */
+    justify-content: space-between; /* vertically center icon and label */
+    margin-bottom: 0px; /* space between steps */
+    height: 100%;
+}
+
+/* icon + label stack */
+.iconNlabel {
+    display: flex;
+    flex-direction: column; /* stack icon over label */
+    align-items: center;
+    gap: 6px;
+}
+
+/* icons styled as circles */
+.iconNlabel svg {
+    background: white;
+    border: 2px solid #F4A261;
+    border-radius: 50%;
+    padding: 6px;
+    font-size: 28px;
+    color: #F4A261;
+}
+
+/* completed/current state highlights */
+.progress-step.completed .iconNlabel svg {
+    border-color: #63a6dd;
+    background: #63a6dd;
+    color: white;
+}
+
+.progress-step.current .iconNlabel svg {
+    border-color: #F4A261;
+}
+
+/* labels */
+.progress-label {
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #F4A261;
+    text-align: center;
+}

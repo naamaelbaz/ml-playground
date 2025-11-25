@@ -1,11 +1,13 @@
 :root {
+ 
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
+  /* min-height: 100vh; */
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+   background-color: #f3f6f9;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -21,7 +23,7 @@ a {
 
 
 body {
-  
+  background-color: #f3f6f9;
 }
 
 h1 {
@@ -31,11 +33,20 @@ h1 {
 
 button {
   outline: none;
+  border: solid;
+    border-radius: 999rem;
+    padding: 0.6em 1.2em;
+    background-color: #63a6dd;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 100px;
+    height: 40px;
+    font-size: 10px;
+    cursor: pointer;
 }
 button:hover {
-  border-color: #646cff;
-  
-
+     background-color:  #E6F0FA;
+     color:#F4A261;
 }
 button:focus,
 button:focus-visible {
@@ -52,7 +63,7 @@ button:focus-visible {
   }
   button {
     outline: none;
-    background-color: #f9f9f9;
+ 
     
   }
 

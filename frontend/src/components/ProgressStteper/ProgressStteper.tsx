@@ -20,7 +20,7 @@ const ProgressStepper: React.FC<ProgressStepperProps> = ({
   stepsArray,
 }) => {
     const fillHeight = ((currentStep / stepsArray.length) * 100);
-    console.log(fillHeight);
+   
   return (
     <div className="progress-wrapper">
       {/* Continuous bar */}

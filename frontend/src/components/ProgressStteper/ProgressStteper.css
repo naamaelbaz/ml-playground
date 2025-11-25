@@ -3,7 +3,8 @@
     flex-direction: column;
     align-items: flex-start; /* center icons/labels horizontally */
     position: relative; /* allow absolute bar behind */
-    height: 520px;
+    min-height: 100vh;
+    width:10%;
     
 }
 
@@ -13,7 +14,7 @@
     top: 0;
     left: 20px; /* center the bar relative to icons */
     width: 10px; /* thickness of the bar */
-    height: 100%; /* span full height of wrapper */
+    height: 110%; /* span full height of wrapper */
     background: #eee; /* light gray background */
     border-radius: 2px; /* rounded ends */
     z-index: 1; /* behind icons */
@@ -36,7 +37,7 @@
     flex-direction: column; /* icon + label side by side */
     justify-content: space-between; /* vertically center icon and label */
     margin-bottom: 0px; /* space between steps */
-    height: 100%;
+    flex:1;
 }
 
 /* icon + label stack */
